@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Social Media Dashboard</title>
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <div class="header-content">
+      <div class="header-title">
+        <h1>Social Media Dashboard</h1>
+        <p class="total-followers">Total Followers: 23,004</p>
+      </div>
+      <button id="dark-mode" class="theme-toggle">
+        <span>Dark Mode</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Top Follower Cards -->
+    <section class="top-cards">
+      <article class="card card-facebook">
+        <div class="card-header">
+          <img src="images/icon-facebook.svg" alt="Facebook">
+          <span class="username">@nathanf</span>
+        </div>
+        <div class="card-stats">
+          <h2>1887</h2>
+          <p class="stat-label">Followers</p>
+        </div>
+        <div class="card-change up">
+          <img src="images/icon-up.svg" alt="">
+          <span>12 Today</span>
+        </div>
+      </article>
+
+      <article class="card card-twitter">
+        <div class="card-header">
+          <img src="images/icon-twitter.svg" alt="Twitter">
+          <span class="username">@nathanf</span>
+        </div>
+        <div class="card-stats">
+          <h2>1044</h2>
+          <p class="stat-label">Followers</p>
+        </div>
+        <div class="card-change up">
+          <img src="images/icon-up.svg" alt="">
+          <span>99 Today</span>
+        </div>
+      </article>
+
+      <article class="card card-instagram">
+        <div class="card-header">
+          <img src="images/icon-instagram.svg" alt="Instagram">
+          <span class="username">@realnathanf</span>
+        </div>
+        <div class="card-stats">
+          <h2>11k</h2>
+          <p class="stat-label">Followers</p>
+        </div>
+        <div class="card-change up">
+          <img src="images/icon-up.svg" alt="">
+          <span>1099 Today</span>
+        </div>
+      </article>
+
+      <article class="card card-youtube">
+        <div class="card-header">
+          <img src="images/icon-youtube.svg" alt="YouTube">
+          <span class="username">Nathan F.</span>
+        </div>
+        <div class="card-stats">
+          <h2>8239</h2>
+          <p class="stat-label">Subscribers</p>
+        </div>
+        <div class="card-change down">
+          <img src="images/icon-down.svg" alt="">
+          <span>144 Today</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="overview">
+      <h2 class="overview-title">Overview - Today</h2>
+      
+      <div class="overview-grid">
+        <div class="overview-card">
+          <div class="overview-header">
+            <p class="overview-label">Page Views</p>
+            <img src="images/icon-up.svg" alt="">
+          </div>
+          <div class="overview-stats">
+            <h3>87</h3>
+            <span class="change up">3%</span>
+          </div>
+        </div>
+
+        <div class="overview-card">
+          <div class="overview-header">
+            <p class="overview-label">Likes</p>
+            <img src="images/icon-up.svg" alt="">
+          </div>
+          <div class="overview-stats">
+            <h3>52</h3>
+            <span class="change up">2%</span>
+          </div>
+        </div>
+
+        <div class="overview-card">
+          <div class="overview-header">
+            <p class="overview-label">Likes</p>
+            <img src="images/icon-up.svg" alt="">
+          </div>
+          <div class="overview-stats">
+            <h3>5462</h3>
+            <span class="change up">2257%</span>
+          </div>
+        </div>
+
+        <div class="overview-card">
+          <div class="overview-header">
+            <p class="overview-label">Profile Views</p>
+            <img src="images/icon-up.svg" alt="">
+          </div>
+          <div class="overview-stats">
+            <h3>52k</h3>
+            <span class="change up">1375%</span>
+          </div>
+        </div>
+
+        <div class="overview-card">
+          <div class="overview-header">
+            <p class="overview-label">Retweets</p>
+            <img src="images/icon-up.svg" alt="">
+          </div>
+          <div class="overview-stats">
+            <h3>117</h3>
+            <span class="change up">303%</span>
+          </div>
+        </div>
+
+        <div class="overview-card">
+          <div class="overview-header">
+            <p class="overview-label">Likes</p>
+            <img src="images/icon-up.svg" alt="">
+          </div>
+          <div class="overview-stats">
+            <h3>507</h3>
+            <span class="change up">553%</span>
+          </div>
+        </div>
+
+        <div class="overview-card">
+          <div class="overview-header">
+            <p class="overview-label">Likes</p>
+            <img src="images/icon-up.svg" alt="">
+          </div>
+          <div class="overview-stats">
+            <h3>107</h3>
+            <span class="change up">19%</span>
+          </div>
+        </div>
+
+        <div class="overview-card">
+          <div class="overview-header">
+            <p class="overview-label">Total Views</p>
+            <img src="images/icon-up.svg" alt="">
+          </div>
+          <div class="overview-stats">
+            <h3>1407</h3>
+            <span class="change up">12%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
